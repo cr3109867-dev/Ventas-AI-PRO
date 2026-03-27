@@ -1,0 +1,15 @@
+fecha,producto,categoria,precio,cantidad,cliente,ciudad,metodo_pago
+2024-01-01,Laptop,Electronica,3500,1,Juan,Medellin,Tarjeta
+2024-01-02,Mouse,Electronica,50,2,Ana,Bogota,Efectivo
+2024-01-03,Teclado,Electronica,120,1,Carlos,Cali,Transferencia
+2024-01-04,Silla,Hogar,300,1,Laura,Medellin,Tarjeta
+2024-01-05,Escritorio,Hogar,800,1,Pedro,Bogota,Transferencia
+2024-01-06,Laptop,Electronica,3500,1,Sofia,Cali,Tarjeta
+2024-01-07,Mouse,Electronica,50,3,Juan,Medellin,Efectivo
+2024-01-08,Monitor,Electronica,900,1,Ana,Bogota,Tarjeta
+2024-01-09,Silla,Hogar,300,2,Carlos,Cali,Transferencia
+2024-01-10,Teclado,Electronica,120,1,Laura,Medellin,Efectivo
+2024-01-11,Escritorio,Hogar,800,1,Pedro,Bogota,Tarjeta
+2024-01-12,Laptop,Electronica,3500,1,Sofia,Cali,Transferencia
+2024-01-13,Mouse,Electronica,50,2,Juan,Medellin,Tarjeta
+2024-01-14,Monitor,Electronica,900,1,Ana,Bogota,Efectivo
